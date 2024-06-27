@@ -6,3 +6,9 @@
 | Xpath using contains() function | //tag[contains(@attribute, 'value')] | 1.//input[contains(@id, 'Email')]  2.//input[contains(@placeholder,'E-Mail')] |
 | contains() with Multiple Attributes | - | 1.//input[contains(@id,'Email') and contains(@name, 'Email')]  2.//input[contains(@id,'Email') and (@placeholder,'E-Mail') and contains(@name,'email')]  |
 | Xpath- One Attribute with contains() method and Other attribute without contains() | - | 1. //input[contains(@id,'Email') and @type='text']  2. //input[contains(@placeholder,'E-Mail') and @name='email'] |
+| text() function usage in Xpath |  //tag[text()="value"] | /a[text()="My Account"] |
+| text() and @attr together in Xpath | //tag[text()="value" and @attribute='value'] | //a[text()='Address Book' and @class='list-group-item'] |
+| contains() with text() | //tag[contains(text(),'value')] | //span[contains(text(),'internationally')] |
+| Multiple contains() with text() in Xpath | /tag[contains(text(),'value') and contains(@attribute,'value')] | //a[contains(text(),'Gift') and contains(@href,'gift-cards')] |
+| Xpath using starts-with() | //tag[starts-with(text(),'value')] | //a[starts-with(text(),'Registry')] |
+| Xpath using starts-with()- and attribute value | //tag[starts-with(@attribute, 'value')] | 1. //input[starts-with(@class,'form-')] 2. //input[starts-with(@id,'Email')] |
