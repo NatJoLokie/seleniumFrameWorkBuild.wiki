@@ -12,3 +12,6 @@
 | Multiple contains() with text() in Xpath | /tag[contains(text(),'value') and contains(@attribute,'value')] | //a[contains(text(),'Gift') and contains(@href,'gift-cards')] |
 | Xpath using starts-with() | //tag[starts-with(text(),'value')] | //a[starts-with(text(),'Registry')] |
 | Xpath using starts-with()- and attribute value | //tag[starts-with(@attribute, 'value')] | 1. //input[starts-with(@class,'form-')] 2. //input[starts-with(@id,'Email')] |
+| Indexing/Positioning in Xpath | (X-path)[i] | (//input[@class='form-control'])[2] |
+| position() function in Xpath | (X-path)[position()=i | (//input[@class='form-control'])[position()=2] |
+| last() function in Xpath | (X-path)[last()] (X-path)[last()-1] | ((//div[@class='navFooterLinkCol navAccessibility'])[last()]//a)[last()] | 
