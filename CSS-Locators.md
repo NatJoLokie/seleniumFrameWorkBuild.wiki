@@ -28,9 +28,16 @@
 ***
 |  `**Topic **` | `**Syntax**` | `**Example**` |
 |--- |---|---|
-| Sibling + immediate sibling | attribute_value + following-sibling tag | #demo_password_label + input |
-| Sibling ~  all sibling  | attribute_value ~ following-sibling tags | #demo_password_label ~ input|
+| Sibling id + immediate sibling | #id_value + following-sibling tag | #demo_password_label + input |
+| Sibling class + immediate sibling | .class_value + following-sibling tag | .demo_password_label + input |
+| Sibling attribute + immediate sibling | attribute_value + following-sibling tag |span[name='username'] + input |
+| Sibling id ~  all sibling  | #id_value ~ following-sibling tags | #demo_password_label ~ input|
+| Sibling class ~  all sibling  | .class_value ~ following-sibling tags | .demo_password_label ~ input|
+| Sibling attribute ~ all sibling | attribute_value ~ following-sibling tag |span[name='username'] ~ input |
 ***
 |  `**Topic **` | `**Syntax**` | `**Example**` |
 |--- |---|---|
-| Child > | tag[attribute='value/values'] > child tag | span[name='username'] > input  |
+| Child id > | #id_value > child tag | #demo_password_label > input  |
+| Child class > | .class_value > child tag | .demo_password_label > input  |
+| Child attribute > | tag[attribute='value/values'] > child tag | span[name='username'] > input  |
+***
