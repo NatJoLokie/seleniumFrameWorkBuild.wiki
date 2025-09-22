@@ -15,3 +15,4 @@
 | Indexing/Positioning in Xpath | (X-path)[i] | (//input[@class='form-control'])[2] |
 | position() function in Xpath | (X-path)[position()=i | (//input[@class='form-control'])[position()=2] |
 | last() function in Xpath | (X-path)[last()] (X-path)[last()-1] | ((//div[@class='navFooterLinkCol navAccessibility'])[last()]//a)[last()] | 
+***
